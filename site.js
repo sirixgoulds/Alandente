@@ -24,7 +24,7 @@ document.querySelectorAll('[data-share]').forEach(link => {
     if (!navigator.share) return;
     event.preventDefault();
     try {
-      await navigator.share({ title: 'Alan Dente | Finanzas con propósito', text: 'Te comparto la página de Alan Dente, te puede ayudar a ordenar tus finanzas.', url: 'https://finanzas-ad.netlify.app/' });
+      await navigator.share({ title: 'Alan Dente | Finanzas con propósito', text: 'Te comparto la página de Alan Dente, te puede ayudar a ordenar tus finanzas.', url: 'https://sirixgoulds.github.io/Alandente/' });
     } catch (e) { /* la persona canceló */ }
   });
 });
