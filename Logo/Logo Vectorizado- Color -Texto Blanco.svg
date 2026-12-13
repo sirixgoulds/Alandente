@@ -32,7 +32,7 @@
   <defs
      id="defs13">
     <style
-       id="style1">.cls-1{fill:none;}.cls-2{clip-path:url(#clip-path);}.cls-3{clip-path:url(#clip-path-2);}.cls-4{fill:#1b2b40;}.cls-5{fill:url(#Degradado_sin_nombre_22);}.cls-6{clip-path:url(#clip-path-4);}.cls-7{clip-path:url(#clip-path-5);}.cls-8{clip-path:url(#clip-path-7);}.cls-9{clip-path:url(#clip-path-8);}.cls-10{fill:#63993b;}.cls-11{fill:#3f6d24;}.cls-12{clip-path:url(#clip-path-10);}.cls-13{clip-path:url(#clip-path-11);}</style>
+       id="style1">.cls-1{fill:none;}.cls-2{clip-path:url(#clip-path);}.cls-3{clip-path:url(#clip-path-2);}.cls-4{fill:#00451f;}.cls-5{fill:url(#Degradado_sin_nombre_22);}.cls-6{clip-path:url(#clip-path-4);}.cls-7{clip-path:url(#clip-path-5);}.cls-8{clip-path:url(#clip-path-7);}.cls-9{clip-path:url(#clip-path-8);}.cls-10{fill:#49b900;}.cls-11{fill:#247a12;}.cls-12{clip-path:url(#clip-path-10);}.cls-13{clip-path:url(#clip-path-11);}</style>
     <clipPath
        id="clip-path">
       <rect
@@ -62,31 +62,31 @@
        gradientUnits="userSpaceOnUse">
       <stop
          offset="0"
-         stop-color="#f7f0bc"
+         stop-color="#e0f1de"
          id="stop2" />
       <stop
          offset="0.14"
-         stop-color="#e7d898"
+         stop-color="#bee7ab"
          id="stop3" />
       <stop
          offset="0.33"
-         stop-color="#d6bd6e"
+         stop-color="#91d572"
          id="stop4" />
       <stop
          offset="0.51"
-         stop-color="#c8a84e"
+         stop-color="#68be3d"
          id="stop5" />
       <stop
          offset="0.69"
-         stop-color="#be9937"
+         stop-color="#49a819"
          id="stop6" />
       <stop
          offset="0.86"
-         stop-color="#b89029"
+         stop-color="#318a00"
          id="stop7" />
       <stop
          offset="1"
-         stop-color="#b68d24"
+         stop-color="#318a00"
          id="stop8" />
     </radialGradient>
     <clipPath
